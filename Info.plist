@@ -3,10 +3,12 @@
 <plist version="1.0"><dict>
 <key>CFBundleIdentifier</key><string>app.pilha.mac</string>
 <key>CFBundleName</key><string>Aracê</string>
+<key>CFBundleDisplayName</key><string>Aracê</string>
+<key>LSHasLocalizedDisplayName</key><true/>
 <key>CFBundleExecutable</key><string>Pilha</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleShortVersionString</key><string>1.5</string>
-<key>CFBundleVersion</key><string>6</string>
+<key>CFBundleShortVersionString</key><string>1.5.1</string>
+<key>CFBundleVersion</key><string>7</string>
 <key>CFBundleDevelopmentRegion</key><string>pt-BR</string>
 <key>LSMinimumSystemVersion</key><string>14.0</string>
 <key>LSUIElement</key><true/>

@@ -20,7 +20,7 @@ Este é o app da barra de menus e o widget. Os dados vêm do [app do celular](ht
 ./instalar.sh
 ```
 
-O script compila, põe o `Aracê.app` em Aplicativos e abre. Leia o código QR com o app do celular e adicione o widget em **Editar Widgets**.
+O script compila, põe o `Arace.app` em Aplicativos e abre. Leia o código QR com o app do celular e adicione o widget em **Editar Widgets**.
 
 ## Como funciona
 
@@ -39,5 +39,5 @@ Projeto independente, sem vínculo com Samsung, Apple ou Minhas Finanças.
 
 ## Testes
 
-- `Aracê.app/Contents/MacOS/Pilha --snapshot <pasta>` confere as regras dos dados e desenha as telas em PNG.
-- `Aracê.app/Contents/MacOS/Pilha --test-finance <url>` faz login e consulta em um servidor falso.
+- `Arace.app/Contents/MacOS/Pilha --snapshot <pasta>` confere as regras dos dados e desenha as telas em PNG.
+- `Arace.app/Contents/MacOS/Pilha --test-finance <url>` faz login e consulta em um servidor falso.
