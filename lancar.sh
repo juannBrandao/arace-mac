@@ -42,9 +42,9 @@ git commit -qam "Versão $nova"
 git tag "v$nova"
 git push -q --atomic origin main "v$nova"
 somas="$(cd "$saida" && shasum -a 256 "${arquivos[@]}")"
-(cd "$saida" && gh release create "v$nova" "${arquivos[@]}" --verify-tag --title "Aracê $nova" --notes "$nota
+gh release create "v$nova" "${arquivos[@]/#/$saida/}" --verify-tag --title "Aracê $nova" --notes "$nota
 
 \`\`\`
 $somas
-\`\`\`")
+\`\`\`"
 echo "Publicado: Aracê $nova"
