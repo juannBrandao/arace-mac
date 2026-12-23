@@ -6,15 +6,27 @@ Seu dia num widget: passos, minutos ativos, calorias, sono, bateria do celular e
 
 *Aracê* vem do tupi e é traduzido como aurora, o nascer do dia.
 
+## Baixar
+
+**[Baixar o Aracê para Mac](https://github.com/juannBrandao/arace-mac/releases/latest/download/Arace.dmg)** e o **[app do celular](https://github.com/juannBrandao/arace-android/releases/latest/download/Arace-celular.apk)**. Os links levam sempre à versão mais nova.
+
+1. Abra o `Arace.dmg` e arraste o Aracê para Aplicativos.
+2. Abra o app. O macOS vai avisar que não conhece o desenvolvedor, porque o app não tem a assinatura paga da Apple. Para liberar, vá em **Ajustes do Sistema > Privacidade e Segurança** e clique em **Abrir Mesmo Assim**.
+3. No celular, instale o APK, toque em **Conectar ao Mac** e leia o código QR.
+4. Clique com o botão direito na mesa, escolha **Editar Widgets** e adicione o Aracê.
+
+Para atualizar, baixe de novo e substitua o app em Aplicativos.
+
 Este é o app da barra de menus e o widget. Os dados vêm do [app do celular](https://github.com/juannBrandao/arace-android), direto pela rede Wi-Fi, sem servidor no meio.
 
 ## Requisitos
 
-- macOS 14 ou mais novo. Testado só em Mac com chip Apple.
-- Ferramentas de linha de comando da Apple: `xcode-select --install`.
+- macOS 14 ou mais novo, com chip Apple ou Intel. Testado em uso só em Mac com chip Apple.
 - Um celular Samsung com o app do Aracê. Testado só com Galaxy S24 Ultra e Galaxy Watch Ultra 2, em português.
 
-## Instalar
+## Compilar
+
+Precisa das ferramentas da Apple: `xcode-select --install`.
 
 ```bash
 ./instalar.sh
@@ -36,6 +48,10 @@ O projeto nasceu com o nome Pilha, que continua nos identificadores internos par
 Lê o [Minhas Finanças](https://minhasfinancas.app.br) pelo MCP dele. O login é no navegador, com permissão só de leitura (`finances:read`), e o acesso fica no seu Mac. "Ocultar valores", na engrenagem, troca os números por pontos.
 
 Projeto independente, sem vínculo com Samsung, Apple ou Minhas Finanças.
+
+## Publicar uma versão
+
+Com as mudanças em um commit, rode `./lancar.sh "o que mudou"`. Ele testa, sobe a versão, envia ao GitHub e publica o `Arace.dmg`.
 
 ## Testes
 
